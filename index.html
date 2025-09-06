@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Progress: Kids' Interactive Instrument</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Kids musical adventure</h1>
+      <canvas id="sparkleCanvas"></canvas>
+
+      <section>
+        <h2>Project Overview</h2>
+        <p>
+          This project responds to the <strong>Novel Input</strong> creative
+          prompt, using the <strong>Random</strong> technique via
+          <code>Math.random()</code>. The UI is an interactive digital
+          instrument designed for kids, built on top of a provided audio system.
+          It transforms touch or click inputs into playful musical notes and
+          colorful visuals, with randomized sound effects to keep the experience
+          engaging and unpredictable.
+        </p>
+        <p>
+          <strong>Live Prototype:</strong>
+          <a href="https://kids-instrument.netlify.app">View Prototype</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Conceptual Response</h2>
+        <p>
+          The concept is a fun, intuitive instrument for kids that encourages
+          creativity through novel touch-based inputs. Inspired by children's
+          music apps and physical toys like xylophones, the UI uses bright
+          colors and randomized sounds to create a delightful, exploratory
+          experience. The goal is to make music creation accessible and exciting
+          for young users.
+        </p>
+        <h3>Visual Plan</h3>
+        <p>
+          The visual plan features a canvas with colorful, animated shapes
+          (e.g., stars, circles) that appear when kids tap or click, each
+          triggering a unique sound. Below is a sketch of the interface:
+        </p>
+        <img
+          src="https://via.placeholder.com/600x400?text=Kids+Instrument+Sketch"
+          alt="Kids Instrument Sketch"
+        />
+        <h3>Design References</h3>
+        <ul>
+          <li>
+            <a href="https://webaudioapi.com">Web Audio API</a> for sound
+            generation techniques.
+          </li>
+          <li>
+            <a href="https://p5js.org">p5.js</a> for simple, interactive canvas
+            animations.
+          </li>
+          <li>
+            <a href="https://www.toontastic.com">Toontastic</a> for kid-friendly
+            UI design inspiration.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Technical Approach</h2>
+        <p>
+          The prototype is built using HTML, JavaScript, and p5.js for rendering
+          interactive visuals, integrated with the Web Audio API for sound
+          generation. The <code>Math.random()</code> method randomizes pitch and
+          timbre of notes triggered by user inputs. A system map outlines the
+          architecture:
+        </p>
+        <ul>
+          <li><strong>Input:</strong> Touch or mouse clicks on the canvas.</li>
+          <li>
+            <strong>Processing:</strong> Web Audio API generates notes with
+            randomized parameters (pitch, duration) using
+            <code>Math.random()</code>.
+          </li>
+          <li>
+            <strong>Output:</strong> p5.js renders colorful shapes that animate
+            in sync with the audio.
+          </li>
+        </ul>
+        <img
+          src="https://via.placeholder.com/600x400?text=System+Map"
+          alt="System Map"
+        />
+      </section>
+
+      <section>
+        <h2>Peer User Testing Reflection</h2>
+        <p>During week 8 peer user testing, I provided two feedback prompts:</p>
+        <ol>
+          <li>
+            How engaging is the randomized sound and visual feedback for a young
+            audience?
+          </li>
+          <li>
+            Is the touch/click interaction intuitive enough for kids to use
+            without guidance?
+          </li>
+        </ol>
+        <p>
+          <strong>Feedback Summary:</strong> Peers noted that kids loved the
+          bright visuals and random sounds but found the interface slightly
+          cluttered. Some suggested larger hit areas for touch inputs to
+          accommodate younger users with less precise motor skills.
+        </p>
+        <p>
+          <strong>Response to Feedback:</strong> I plan to simplify the
+          interface by reducing the number of on-screen elements and increasing
+          the size of interactive areas. Additionally, I’ll add a brief animated
+          tutorial to guide first-time users, ensuring the experience remains
+          intuitive and fun.
+        </p>
+      </section>
+
+      <footer>
+        <p>Submitted by Rania Nazzal | September 2025</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
